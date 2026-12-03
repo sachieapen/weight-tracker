@@ -15,7 +15,9 @@ Run these checks on the Pixel 7 in Chrome after the app is published over HTTPS.
 - [ ] Confirm the import message reports **149 imported, 0 updated, 0 skipped** on an empty log.
 - [ ] Confirm newest-first history begins with 3-Dec-2026 at 74.2 kg and ends with 30-May-2026 at 78.1 kg.
 - [ ] Confirm intentionally blank periods remain absent: 20–26 Jul, 1–19 Sep, 26 Sep–5 Oct, 12 Nov, and 22–23 Nov.
-- [ ] Confirm 30-day, 90-day, 6-month, 1-year, and all-time ranges; use +/−, pinch to zoom, drag to pan, and Reset.
+- [ ] Confirm 1-week, 30-day, 90-day, 6-month, 1-year, and all-time ranges; 1 week is selected by default. Use +/−, pinch to zoom, drag to pan, and Reset.
+- [ ] Tap a daily-weight dot and confirm the selected date and logged weight appear; the selected dot should be highlighted.
+- [ ] Confirm History is grouped under month headings, newest month first, with dates still newest first within each month. Edit and Delete should continue to work within the groups.
 - [ ] Check the rolling average manually: for 30-May through 5-Jun the seven values average 77.8857 kg, displayed about 77.9 kg.
 - [ ] Check a gap window: on 27-Jul, only the 27-Jul measurement is in its trailing seven calendar days, so the average is 75.1 kg.
 - [ ] Check weeks 1–7 Jun: average is about 77.3 kg across 7/7 days, compared with 78.1 kg across 2/7 days for 25–31 May; change is about −0.8 kg.
@@ -46,3 +48,4 @@ Run these checks on the Pixel 7 in Chrome after the app is published over HTTPS.
 - [ ] Open the installed app online, wait for the new service worker to activate, close/reopen, then go offline and confirm the new shell works with the existing IndexedDB log intact.
 
 Record failures and screenshots in this file as checks are completed. Do not mark the Pixel acceptance tests complete based only on desktop or emulator results.
+
