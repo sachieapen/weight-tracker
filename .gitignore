@@ -1,0 +1,4 @@
+# User data: keep local history imports out of GitHub and public deployments.
+weight-log-import.json
+weight-log-backup-*.json
+weight-log-*-import.json
