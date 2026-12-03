@@ -17,7 +17,7 @@ Run these checks on the Pixel 7 in Chrome after the app is published over HTTPS.
 - [ ] Confirm intentionally blank periods remain absent: 20–26 Jul, 1–19 Sep, 26 Sep–5 Oct, 12 Nov, and 22–23 Nov.
 - [ ] Confirm 1-week, 30-day, 90-day, 6-month, 1-year, and all-time ranges; 1 week is selected by default. Use +/−, pinch to zoom, drag to pan, and Reset.
 - [ ] Tap a daily-weight dot and confirm the selected date and logged weight appear; the selected dot should be highlighted.
-- [ ] Confirm History is grouped under month headings, newest month first, with dates still newest first within each month. Edit and Delete should continue to work within the groups.
+- [ ] Confirm History is condensed into collapsed month sections, newest month first, with an entry count on each heading. Expand a month and verify dates remain newest first and Edit/Delete still work.
 - [ ] Check the rolling average manually: for 30-May through 5-Jun the seven values average 77.8857 kg, displayed about 77.9 kg.
 - [ ] Check a gap window: on 27-Jul, only the 27-Jul measurement is in its trailing seven calendar days, so the average is 75.1 kg.
 - [ ] Check weeks 1–7 Jun: average is about 77.3 kg across 7/7 days, compared with 78.1 kg across 2/7 days for 25–31 May; change is about −0.8 kg.
@@ -34,7 +34,7 @@ Run these checks on the Pixel 7 in Chrome after the app is published over HTTPS.
 
 ## Backup and restore
 
-- [ ] Tap **Back up now**. Confirm Android's share sheet offers destinations such as Google Drive.
+- [ ] Tap **Back up now**. Confirm Android's share sheet offers destinations such as Google Drive; selecting Drive should not require downloading the file first.
 - [ ] Save to Drive and confirm the generated filename is `weight-log-2026-12-03.json` (or the phone's current local date), with schema version, timestamp, and all entries.
 - [ ] Confirm the app labels the timestamp **Last backup exported** and reports 149 entries. The app cannot confirm the Drive upload itself.
 - [ ] Test a share failure/cancel and confirm the download fallback is offered/started.
